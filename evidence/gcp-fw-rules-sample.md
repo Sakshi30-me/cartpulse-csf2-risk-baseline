@@ -17,3 +17,6 @@
 - **[R-01 / PENDING-FW-01]:** `allow-prod-ssh-temp` permits `tcp:22` from `0.0.0.0/0` to `prod-auth`. Replace `SRC_RANGES` with a corporate VPN CIDR (e.g., `203.0.113.0/28`) or remove the rule in favor of IAP/bastion.
 - **[R-02 / PENDING-NET-02]:** `allow-internal-metrics` is scoped to `10.10.0.0/16`; confirm exporter binding on `dev-metrics-01` and verify no secondary external rule permits `tcp:9100`.
 
+---
+
+> **Disclaimer:** *CartPulse Systems is a fictional organisation created solely for educational, practice, and portfolio review purposes. All details, IP addresses, hostnames, and supporting artifacts in this file are simulated and sanitized—they do not represent a real company, live audit, or active production environment.*
